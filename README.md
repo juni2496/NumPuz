@@ -123,8 +123,8 @@ git push origin feature-name
 
 ## 👩‍💻 Author
 
-Created by **Giannna Fedora Hezagira**
-           **Graca Grammo Isaroryisa**
+Created by **Giannna Fedora Hezagira**,
+           **Graca Grammo Isaroryisa**,
            **Innocent Junior Uwimana**
 
 GitHub: [GitHub Profile](https://github.com/giannnafedorahezagira-dot?utm_source=chatgpt.com)
