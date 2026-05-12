@@ -11,7 +11,7 @@
     </div>
 
     <button v-if="showHome" class="home-button" type="button" @click="$emit('home')" title="Home">
-      ¦
+      
     </button>
   </header>
 </template>
