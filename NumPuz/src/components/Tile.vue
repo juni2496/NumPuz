@@ -1,10 +1,7 @@
-<template>
-  <div
-    class="tile"
-    :class="{ empty: number === 0 }"
-  >
+﻿<template>
+  <button class="tile" :class="{ empty: number === 0 }" type="button">
     {{ number !== 0 ? number : '' }}
-  </div>
+  </button>
 </template>
 
 <script setup>
@@ -12,3 +9,4 @@ defineProps({
   number: Number
 })
 </script>
+

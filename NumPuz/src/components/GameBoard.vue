@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div
     class="board"
     :style="{
@@ -7,7 +7,7 @@
   >
     <Tile
       v-for="(tile, index) in board"
-      :key="index"
+      :key="`${tile}-${index}`"
       :number="tile"
       @click="$emit('move', index)"
     />
@@ -21,4 +21,7 @@ defineProps({
   board: Array,
   size: Number
 })
+
+defineEmits(['move'])
 </script>
+
