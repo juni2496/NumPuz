@@ -24,7 +24,7 @@ html {
 
 body {
   margin: 0;
-  min-width: 320px;
+  min-width: 220px;
   min-height: 100vh;
   color: var(--text);
   background:
@@ -107,13 +107,15 @@ button:focus-visible {
 
 .home-button,
 .icon-button {
-  width: 60px;
+  min-width: 60px;
+  width: auto;
   height: 60px;
   border: 1px solid var(--line);
   border-radius: 14px;
   background: var(--panel);
   color: var(--muted);
   cursor: pointer;
+  padding: 0 14px;
 }
 
 .home-button {
@@ -299,10 +301,11 @@ h1 {
 
 .rank,
 .award-icon {
-  min-width: 44px;
+  min-width: 76px;
   color: var(--violet);
-  font-size: 34px;
+  font-size: 13px;
   font-weight: 900;
+  letter-spacing: 1px;
 }
 
 .score-row strong,
@@ -391,7 +394,9 @@ h1 {
 }
 
 .icon-button {
-  font-size: 22px;
+  font-size: 13px;
+  font-weight: 900;
+  text-transform: uppercase;
 }
 
 .icon-button.active {
@@ -537,4 +542,5 @@ h1 {
     padding: 18px;
   }
 }
+
 

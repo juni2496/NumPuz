@@ -11,7 +11,7 @@
     </div>
 
     <button v-if="showHome" class="home-button" type="button" @click="$emit('home')" title="Home">
-      
+      Home
     </button>
   </header>
 </template>
@@ -38,4 +38,5 @@ const bestScoreLabel = computed(() => {
   return `${minutes}:${String(seconds).padStart(2, '0')}`
 })
 </script>
+
 
