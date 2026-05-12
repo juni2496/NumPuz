@@ -1,42 +1,142 @@
-# Numpuz
+# NumPuz
 
-This template should help get you started developing with Vue 3 in Vite.
+A modern and interactive number puzzle game built to challenge logic, concentration, and problem-solving skills.
 
-## Recommended IDE Setup
+---
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## 📖 Description
 
-## Recommended Browser Setup
+NumPuz is a puzzle game where players arrange shuffled numbers into the correct order.  
+The project focuses on clean UI, smooth gameplay, and responsive design for an engaging user experience.
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+---
 
-## Type Support for `.vue` Imports in TS
+## ✨ Features
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+- 🎮 Interactive puzzle gameplay
+- 🔢 Number tile movement system
+- 🧠 Logic and problem-solving challenge
+- 📱 Responsive design
+- ⚡ Fast and lightweight
+- 🎨 Clean user interface
 
-## Customize configuration
+---
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## 🛠 Technologies Used
 
-## Project Setup
+- HTML
+- CSS
+- JavaScript
 
-```sh
-npm install
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/NumPuz.git
 ```
 
-### Compile and Hot-Reload for Development
+Open the project folder:
 
-```sh
-npm run dev
+```bash
+cd NumPuz
 ```
 
-### Type-Check, Compile and Minify for Production
+---
 
-```sh
-npm run build
+## ▶️ Usage
+
+Run the project by opening:
+
+```bash
+index.html
 ```
+
+in your browser.
+
+---
+
+## 📂 Project Structure
+
+```plaintext
+NumPuz/
+│
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+└── README.md
+```
+
+---
+
+## 📸 Screenshots
+
+Add your screenshots here:
+
+```markdown
+![Game Screenshot](assets/image.png)
+```
+
+---
+
+## 🎯 Future Improvements
+
+- Add timer functionality
+- Add score tracking
+- Add difficulty levels
+- Add sound effects
+- Add multiplayer mode
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome.
+
+To contribute:
+
+1. Fork the repository
+2. Create a new branch
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push to your branch
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request
+
+---
+
+## 👩‍💻 Author
+
+Created by **Giannna Fedora Hezagira**
+           **Graca Grammo Isaroryisa**
+           **Innocent Junior Uwimana**
+
+GitHub: [GitHub Profile](https://github.com/giannnafedorahezagira-dot?utm_source=chatgpt.com)
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## ⭐ Support
+
+If you like this project, consider giving it a star on GitHub ⭐
