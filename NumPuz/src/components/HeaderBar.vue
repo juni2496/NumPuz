@@ -1,8 +1,11 @@
 ﻿<template>
   <header class="header-bar">
     <div class="brand-block">
-      <div class="brand-title">NUMPUZ</div>
-      <div class="brand-subtitle">Sliding Puzzle</div>
+      <img class="brand-logo" src="../assets/logo.svg" alt="NumPuz logo" />
+      <div>
+        <div class="brand-title">NUMPUZ</div>
+        <div class="brand-subtitle">Sliding Puzzle</div>
+      </div>
     </div>
 
     <div class="header-stats" v-if="showHome">

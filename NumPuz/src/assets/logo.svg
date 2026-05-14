@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 261.76 226.69"><path d="M161.096.001l-30.225 52.351L100.647.001H-.005l130.877 226.688L261.749.001z" fill="#41b883"/><path d="M161.096.001l-30.225 52.351L100.647.001H52.346l78.526 136.01L209.398.001z" fill="#34495e"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">NumPuz logo</title>
+  <desc id="desc">A neon sliding puzzle grid forming the letters N and P.</desc>
+  <defs>
+    <linearGradient id="tile" x1="72" y1="58" x2="424" y2="454" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35f57e"/>
+      <stop offset=".48" stop-color="#6f63ff"/>
+      <stop offset="1" stop-color="#ff7abd"/>
+    </linearGradient>
+    <linearGradient id="face" x1="104" y1="92" x2="380" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#252538"/>
+      <stop offset="1" stop-color="#11111b"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feColorMatrix in="blur" values="0 0 0 0 0.44 0 0 0 0 0.39 0 0 0 0 1 0 0 0 .9 0"/>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="116" fill="#08080f"/>
+  <path d="M80 136c0-30.93 25.07-56 56-56h240c30.93 0 56 25.07 56 56v240c0 30.93-25.07 56-56 56H136c-30.93 0-56-25.07-56-56V136Z" fill="#151522"/>
+  <path d="M96 136c0-22.09 17.91-40 40-40h240c22.09 0 40 17.91 40 40v240c0 22.09-17.91 40-40 40H136c-22.09 0-40-17.91-40-40V136Z" fill="none" stroke="url(#tile)" stroke-width="18" filter="url(#glow)"/>
+
+  <g stroke="#08080f" stroke-width="12">
+    <rect x="116" y="116" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="212" y="116" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="308" y="116" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="116" y="212" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="212" y="212" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="308" y="212" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="116" y="308" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="212" y="308" width="88" height="88" rx="18" fill="url(#face)"/>
+    <rect x="308" y="308" width="88" height="88" rx="18" fill="#0b0b13" stroke-dasharray="12 10"/>
+  </g>
+
+  <path d="M151 342V170h42l74 96v-96h44v172h-41l-75-96v96h-44Z" fill="#f0f0f8"/>
+  <path d="M318 170h27c34 0 58 20 58 52s-24 53-58 53h-27v67h-43V170h43Zm0 39v28h23c10 0 18-5 18-14s-8-14-18-14h-23Z" fill="#35f57e"/>
+  <circle cx="356" cy="356" r="14" fill="#ffbd45"/>
+</svg>

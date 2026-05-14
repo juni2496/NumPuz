@@ -72,6 +72,18 @@ button:focus-visible {
   letter-spacing: 0;
 }
 
+.brand-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand-logo {
+  width: 70px;
+  height: 70px;
+  filter: drop-shadow(0 14px 26px rgba(111, 99, 255, 0.28));
+}
+
 .brand-subtitle,
 .header-stats,
 .eyebrow,
@@ -714,6 +726,11 @@ h1 {
 
   .brand-title {
     font-size: 28px;
+  }
+
+  .brand-logo {
+    width: 56px;
+    height: 56px;
   }
 
   .menu-view {
