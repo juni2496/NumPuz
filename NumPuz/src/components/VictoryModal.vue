@@ -2,8 +2,13 @@
   <div class="overlay">
     <div class="modal" :class="{ 'game-over': result === 'lost' }">
       <p class="modal-kicker">{{ difficulty }} {{ result === 'won' ? 'cleared' : 'expired' }}</p>
-      <h2>{{ result === 'won' ? 'Puzzle Solved' : 'Game Over' }}</h2>
-      <p v-if="result === 'won'">{{ formatTime(time) }} · {{ moves }} moves</p>
+      <h2>{{ result === 'won' ? 'Congratulations!' : 'Game Over' }}</h2>
+      <div v-if="result === 'won'" class="reward-summary">
+        <p>{{ formatTime(time) }} · {{ moves }} moves</p>
+        <strong>+{{ coinsEarned }} coins</strong>
+        <small v-if="nextLevelUnlocked">Next level unlocked</small>
+        <small v-else>Level complete</small>
+      </div>
       <p v-else>Time ran out. Try the puzzle again.</p>
       <div class="modal-actions">
         <button class="secondary-action" type="button" @click="$emit('menu')">Menu</button>
@@ -20,6 +25,14 @@ defineProps({
   moves: Number,
   time: Number,
   difficulty: String,
+  coinsEarned: {
+    type: Number,
+    default: 0
+  },
+  nextLevelUnlocked: {
+    type: Boolean,
+    default: false
+  },
   result: {
     type: String,
     default: 'won'

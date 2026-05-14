@@ -130,8 +130,8 @@ button:focus-visible {
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  width: min(468px, 100%);
+  grid-template-columns: repeat(4, 1fr);
+  width: min(620px, 100%);
   padding: 6px;
   border: 1px solid var(--line);
   border-radius: 18px;
@@ -164,6 +164,34 @@ button:focus-visible {
 
 .play-panel {
   margin-top: 70px;
+}
+
+.wallet-strip,
+.wallet-card {
+  width: max-content;
+  margin: 0 auto 26px;
+  border: 1px solid rgba(255, 189, 69, 0.42);
+  border-radius: 14px;
+  background: rgba(255, 189, 69, 0.08);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  font-family: 'JetBrains Mono', monospace;
+  text-transform: uppercase;
+}
+
+.wallet-strip span,
+.wallet-card span {
+  color: var(--muted);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.wallet-strip strong,
+.wallet-card strong {
+  font-size: 22px;
 }
 
 .eyebrow {
@@ -242,6 +270,93 @@ h1 {
   font-size: 16px;
 }
 
+.level-panel {
+  margin-top: 30px;
+  border: 1px solid rgba(41, 42, 65, 0.72);
+  border-radius: 20px;
+  background: rgba(17, 17, 27, 0.62);
+  padding: 24px;
+}
+
+.level-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+  text-align: left;
+}
+
+.level-heading span,
+.level-button small {
+  color: var(--muted);
+  font-family: 'JetBrains Mono', monospace;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.level-heading span {
+  font-size: 13px;
+}
+
+.level-heading strong {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.level-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.level-button {
+  min-height: 86px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--panel-soft);
+  color: var(--text);
+  cursor: pointer;
+  display: grid;
+  align-content: center;
+  gap: 8px;
+  padding: 14px 10px;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.secondary-action:disabled,
+.level-button:disabled {
+  cursor: not-allowed;
+}
+
+.level-button:not(:disabled):hover,
+.level-button.selected {
+  border-color: rgba(53, 245, 126, 0.72);
+  box-shadow: 0 0 0 1px rgba(53, 245, 126, 0.3);
+  transform: translateY(-1px);
+}
+
+.level-button.locked {
+  cursor: not-allowed;
+  opacity: 0.42;
+}
+
+.level-button.locked span,
+.level-button.locked small {
+  color: rgba(133, 134, 166, 0.78);
+}
+
+.level-button span {
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.level-button small {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
 .primary-action,
 .secondary-action {
   min-width: min(400px, 100%);
@@ -270,6 +385,56 @@ h1 {
   border: 1px solid var(--line);
   background: var(--panel-soft);
   box-shadow: none;
+}
+
+.secondary-action:disabled {
+  color: rgba(133, 134, 166, 0.64);
+  opacity: 0.54;
+}
+
+.shop-grid {
+  display: grid;
+  gap: 18px;
+  margin-top: 34px;
+}
+
+.shop-card {
+  min-height: 132px;
+  border: 1px solid rgba(41, 42, 65, 0.72);
+  border-radius: 20px;
+  background: rgba(17, 17, 27, 0.62);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 28px;
+  text-align: left;
+}
+
+.shop-icon {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--gold);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.shop-card strong {
+  display: block;
+  color: var(--text);
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.shop-card small {
+  display: block;
+  max-width: 420px;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.4;
 }
 
 .empty-state {
@@ -346,7 +511,7 @@ h1 {
 .game-topline {
   width: min(1010px, 100%);
   display: grid;
-  grid-template-columns: auto auto 1fr auto;
+  grid-template-columns: auto auto auto 1fr auto;
   align-items: center;
   gap: 14px;
   margin-bottom: 48px;
@@ -375,8 +540,16 @@ h1 {
   font-weight: 900;
 }
 
-.stat-card:nth-child(2) strong {
+.stat-card:nth-child(3) strong {
   color: var(--text);
+}
+
+.compact-stat {
+  min-width: 118px;
+}
+
+.compact-stat strong {
+  color: var(--gold);
 }
 .stat-card.danger {
   border-color: rgba(255, 104, 120, 0.7);
@@ -495,6 +668,29 @@ h1 {
   color: var(--muted);
 }
 
+.reward-summary {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.reward-summary p {
+  margin: 0;
+}
+
+.reward-summary strong {
+  color: var(--gold);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 24px;
+}
+
+.reward-summary small {
+  color: var(--green);
+  font-size: 14px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
 .modal-actions {
   display: flex;
   justify-content: center;
@@ -534,9 +730,25 @@ h1 {
     margin-top: 48px;
   }
 
+  .tabs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tab-button {
+    font-size: 17px;
+  }
+
   .difficulty-card {
     min-height: 132px;
     padding: 26px;
+  }
+
+  .level-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .level-button:last-child {
+    grid-column: 1 / -1;
   }
 
   .primary-action {
