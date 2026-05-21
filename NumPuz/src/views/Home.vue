@@ -150,6 +150,11 @@
         </div>
         <span class="difficulty-pill">{{ currentDifficulty.label }} · Level {{ level }}</span>
 
+      </div>
+
+      <div class="game-stage">
+        <GameBoard :board="board" :size="size" @move="moveTile" />
+
         <div class="game-actions" aria-label="Puzzle actions">
           <button type="button" class="icon-button" title="Undo" @click="undoMove">Undo</button>
           <button type="button" class="icon-button active" :title="hintLabel" @click="showHint">
@@ -182,8 +187,6 @@
           </button>
         </div>
       </div>
-
-      <GameBoard :board="board" :size="size" @move="moveTile" />
     </section>
 
     <VictoryModal
